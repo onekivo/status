@@ -148,17 +148,19 @@
     "url": "https://qr.onekivo.com/healthz",
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "qr",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 585,
-    "timeDay": 505,
-    "timeWeek": 546,
-    "timeMonth": 533,
-    "timeYear": 585,
-    "dailyMinutesDown": {}
+    "time": 738,
+    "timeDay": 5394,
+    "timeWeek": 1763,
+    "timeMonth": 838,
+    "timeYear": 738,
+    "dailyMinutesDown": {
+      "2026-12-31": 0
+    }
   }
 ]
