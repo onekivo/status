@@ -1,7 +1,7 @@
 url: https://qr.onekivo.com/healthz
-status: up
-code: 200
-responseTime: 504
-lastUpdated: 2027-01-01T03:36:14.132Z
+status: down
+code: 504
+responseTime: 10460
+lastUpdated: 2027-01-01T04:02:25.471Z
 startTime: 2026-11-02T16:57:46.966Z
 generator: Upptime <https://github.com/upptime/upptime>
