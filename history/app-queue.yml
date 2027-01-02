@@ -1,7 +1,7 @@
 url: https://app.onekivo.com/api/health
-status: down
-code: 504
-responseTime: 10481
-lastUpdated: 2027-01-01T12:23:20.473Z
+status: up
+code: 200
+responseTime: 487
+lastUpdated: 2027-01-02T01:11:29.136Z
 startTime: 2026-11-02T17:20:55.230Z
 generator: Upptime <https://github.com/upptime/upptime>
