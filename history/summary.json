@@ -5,18 +5,19 @@
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "app",
     "status": "down",
-    "uptime": "98.85%",
-    "uptimeDay": "30.87%",
-    "uptimeWeek": "90.12%",
-    "uptimeMonth": "97.73%",
-    "uptimeYear": "98.85%",
+    "uptime": "98.51%",
+    "uptimeDay": "9.98%",
+    "uptimeWeek": "87.14%",
+    "uptimeMonth": "97.04%",
+    "uptimeYear": "98.51%",
     "time": 689,
     "timeDay": 10278,
     "timeWeek": 1899,
     "timeMonth": 848,
     "timeYear": 689,
     "dailyMinutesDown": {
-      "2027-01-01": 996
+      "2027-01-02": 72,
+      "2027-01-01": 1224
     }
   },
   {
@@ -24,19 +25,20 @@
     "url": "https://app.onekivo.com/api/health",
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "app-database",
-    "status": "down",
-    "uptime": "98.88%",
-    "uptimeDay": "32.63%",
-    "uptimeWeek": "90.38%",
-    "uptimeMonth": "97.79%",
-    "uptimeYear": "98.88%",
-    "time": 546,
-    "timeDay": 5445,
-    "timeWeek": 1634,
+    "status": "up",
+    "uptime": "98.54%",
+    "uptimeDay": "11.82%",
+    "uptimeWeek": "87.40%",
+    "uptimeMonth": "97.10%",
+    "uptimeYear": "98.54%",
+    "time": 548,
+    "timeDay": 3857,
+    "timeWeek": 1528,
     "timeMonth": 702,
-    "timeYear": 546,
+    "timeYear": 548,
     "dailyMinutesDown": {
-      "2027-01-01": 970
+      "2027-01-02": 71,
+      "2027-01-01": 1198
     }
   },
   {
@@ -44,19 +46,20 @@
     "url": "https://app.onekivo.com/api/health",
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "app-queue",
-    "status": "down",
-    "uptime": "99.46%",
-    "uptimeDay": "67.48%",
-    "uptimeWeek": "95.35%",
-    "uptimeMonth": "98.93%",
-    "uptimeYear": "99.46%",
-    "time": 541,
-    "timeDay": 5391,
-    "timeWeek": 1627,
-    "timeMonth": 689,
-    "timeYear": 541,
+    "status": "up",
+    "uptime": "99.12%",
+    "uptimeDay": "46.66%",
+    "uptimeWeek": "92.38%",
+    "uptimeMonth": "98.25%",
+    "uptimeYear": "99.12%",
+    "time": 540,
+    "timeDay": 3756,
+    "timeWeek": 1501,
+    "timeMonth": 683,
+    "timeYear": 540,
     "dailyMinutesDown": {
-      "2027-01-01": 468
+      "2027-01-02": 72,
+      "2027-01-01": 697
     }
   },
   {
@@ -64,19 +67,20 @@
     "url": "https://app.onekivo.com/api/health",
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "app-storage",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
-    "time": 539,
-    "timeDay": 5408,
-    "timeWeek": 1628,
-    "timeMonth": 685,
-    "timeYear": 539,
+    "status": "up",
+    "uptime": "99.65%",
+    "uptimeDay": "79.01%",
+    "uptimeWeek": "97.00%",
+    "uptimeMonth": "99.31%",
+    "uptimeYear": "99.65%",
+    "time": 538,
+    "timeDay": 3767,
+    "timeWeek": 1501,
+    "timeMonth": 679,
+    "timeYear": 538,
     "dailyMinutesDown": {
-      "2027-01-01": 2
+      "2027-01-02": 72,
+      "2027-01-01": 231
     }
   },
   {
@@ -84,19 +88,20 @@
     "url": "https://app.onekivo.com/api/health",
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "app-kms",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 536,
-    "timeDay": 5376,
-    "timeWeek": 1619,
-    "timeMonth": 677,
-    "timeYear": 536,
+    "status": "up",
+    "uptime": "99.65%",
+    "uptimeDay": "79.06%",
+    "uptimeWeek": "97.01%",
+    "uptimeMonth": "99.31%",
+    "uptimeYear": "99.65%",
+    "time": 535,
+    "timeDay": 3750,
+    "timeWeek": 1495,
+    "timeMonth": 672,
+    "timeYear": 535,
     "dailyMinutesDown": {
-      "2027-01-01": 2
+      "2027-01-02": 72,
+      "2027-01-01": 230
     }
   },
   {
@@ -104,19 +109,20 @@
     "url": "https://app.onekivo.com/api/health",
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "app-mail",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.65%",
+    "uptimeDay": "79.11%",
+    "uptimeWeek": "97.02%",
+    "uptimeMonth": "99.31%",
+    "uptimeYear": "99.65%",
     "time": 537,
-    "timeDay": 5316,
-    "timeWeek": 1602,
-    "timeMonth": 679,
+    "timeDay": 3715,
+    "timeWeek": 1481,
+    "timeMonth": 674,
     "timeYear": 537,
     "dailyMinutesDown": {
-      "2027-01-01": 1
+      "2027-01-02": 72,
+      "2027-01-01": 229
     }
   },
   {
@@ -161,19 +167,20 @@
     "icon": "https://onekivo.github.io/status/kivo-192.png",
     "slug": "qr",
     "status": "down",
-    "uptime": "99.15%",
-    "uptimeDay": "48.71%",
-    "uptimeWeek": "92.67%",
-    "uptimeMonth": "98.31%",
-    "uptimeYear": "99.15%",
+    "uptime": "98.80%",
+    "uptimeDay": "34.33%",
+    "uptimeWeek": "89.69%",
+    "uptimeMonth": "97.63%",
+    "uptimeYear": "98.80%",
     "time": 1022,
-    "timeDay": 6446,
+    "timeDay": 5488,
     "timeWeek": 3241,
     "timeMonth": 1377,
     "timeYear": 1022,
     "dailyMinutesDown": {
-      "2027-01-01": 717,
-      "2026-12-31": 21
+      "2027-01-01": 945,
+      "2026-12-31": 21,
+      "2027-01-02": 73
     }
   }
 ]
